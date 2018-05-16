@@ -1,10 +1,4 @@
 <html>
-<head>
-	<meta charset="UTF-8">
-	<meta description="title" content="Quadratic Calculator">
-	<meta description="tags" content="math, quadratic, trinomial, calculator">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
 <body>
 <div id="QuadraticEquationSolver">
 		<p id="header"><b>Quadratic Equation Solver</b></p>
